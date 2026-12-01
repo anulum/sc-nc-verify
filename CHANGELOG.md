@@ -13,3 +13,7 @@ SC-NC-VERIFY — repository foundation
 ## [Unreleased]
 
 Repository foundation and validation tooling are being prepared. There is no released package, equivalence prover, fault-campaign runner, evidence-packet issuer, registered record format or hosted service.
+
+### Changed
+
+- The open Dependabot updates are adopted: the development lock moves mkdocs-material to 9.8.2, mypy to 2.4.1, pytest to 9.2.0, reuse to 6.3.0, virtualenv to 21.14.13 and zizmor to 1.32.0 and adds ast-serialize 0.13.1; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
